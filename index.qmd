@@ -78,13 +78,26 @@ execute:
     <p class="empty-message">Your day will go here.</p>
   </div>
 
-  <div class="dashboard-card">
-    <div class="card-heading">
-      <span class="card-icon">♡</span>
-      <h3>Family to-do</h3>
-    </div>
-    <p class="empty-message">Nothing on the list just yet.</p>
+ <div class="dashboard-card">
+  <div class="card-heading">
+    <span class="card-icon">♡</span>
+    <h3>Family to-do</h3>
   </div>
+
+  <form id="task-form" class="task-form">
+    <input
+      type="text"
+      id="task-title"
+      placeholder="Add a task..."
+      required
+    >
+    <button type="submit" class="task-add-button">+</button>
+  </form>
+
+  <div id="task-list">
+    <p class="empty-message">Loading tasks...</p>
+  </div>
+</div>
 
   <div class="dashboard-card">
     <div class="card-heading">

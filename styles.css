@@ -332,3 +332,104 @@ footer {
   }
 }
 
+
+/* ==========================================
+   FAMILY TO-DO LIST
+========================================== */
+
+.task-form {
+  display: flex;
+  gap: 8px;
+  margin: 18px 0;
+}
+
+.task-form input {
+  flex: 1;
+  min-width: 0;
+  padding: 11px 14px;
+  border: 1px solid var(--warm-gray);
+  border-radius: 10px;
+  background: var(--cream);
+  color: var(--charcoal);
+  font-family: inherit;
+  font-size: 14px;
+}
+
+.task-form input:focus {
+  outline: 2px solid var(--sage);
+  border-color: var(--forest);
+}
+
+.task-add-button {
+  width: 42px;
+  height: 42px;
+  border: none;
+  border-radius: 10px;
+  background: var(--forest);
+  color: white;
+  font-size: 24px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.task-add-button:hover {
+  background: var(--forest-dark);
+}
+
+.task-add-button:disabled {
+  opacity: 0.5;
+  cursor: wait;
+}
+
+.task-row {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  padding: 11px 4px;
+  border-bottom: 1px solid var(--warm-gray);
+}
+
+.task-row:last-child {
+  border-bottom: none;
+}
+
+.task-row input[type="checkbox"] {
+  width: 17px;
+  height: 17px;
+  accent-color: var(--forest);
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.task-title {
+  flex: 1;
+  font-size: 14px;
+  color: var(--charcoal);
+  overflow-wrap: anywhere;
+}
+
+.task-completed {
+  text-decoration: line-through;
+  color: #929992;
+}
+
+.task-delete {
+  border: none;
+  background: transparent;
+  color: #a59b91;
+  font-size: 20px;
+  cursor: pointer;
+  padding: 2px 7px;
+}
+
+.task-delete:hover {
+  color: #b45d50;
+}
+
+#task-list .empty-message {
+  color: #929992;
+  font-size: 13px;
+  text-align: center;
+  padding: 14px 0;
+}
+
