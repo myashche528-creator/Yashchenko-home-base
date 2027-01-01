@@ -1,0 +1,92 @@
+
+---
+title: ""
+format:
+  html:
+    page-layout: full
+    css: styles.css
+execute:
+  enabled: false
+---
+
+::: {.content-visible when-format="html"}
+
+<div class="dashboard">
+<header class="welcome">
+  <div>
+    <p class="eyebrow">OUR LITTLE CORNER OF THE WORLD</p>
+    <h1>Our Little Home Base <span>♡</span></h1>
+    <p class="welcome-text">A little more organized, a little less overwhelmed.</p>
+  </div>
+  <div class="welcome-note">
+    <span>✿</span>
+    <p>Home is our favorite place to be.</p>
+  </div>
+</header>
+
+<section class="date-banner">
+  <div>
+    <p class="eyebrow">TODAY AT HOME</p>
+    <h2 id="today-date">Welcome home</h2>
+  </div>
+  <div class="date-flower">✿</div>
+</section>
+
+<section class="overview-grid">
+  <div class="dashboard-card">
+    <div class="card-heading">
+      <span class="card-icon">☀</span>
+      <h3>Today's plans</h3>
+    </div>
+    <p class="empty-message">Your day will go here.</p>
+  </div>
+
+  <div class="dashboard-card">
+    <div class="card-heading">
+      <span class="card-icon">♡</span>
+      <h3>Family to-do</h3>
+    </div>
+    <p class="empty-message">Nothing on the list just yet.</p>
+  </div>
+
+  <div class="dashboard-card">
+    <div class="card-heading">
+      <span class="card-icon">♧</span>
+      <h3>Dinner tonight</h3>
+    </div>
+    <p class="empty-message">What's cooking tonight?</p>
+  </div>
+
+  <div class="dashboard-card">
+    <div class="card-heading">
+      <span class="card-icon">✿</span>
+      <h3>Grocery list</h3>
+    </div>
+    <p class="empty-message">Your shopping list will appear here.</p>
+  </div>
+</section>
+
+<section class="bottom-section">
+  <div>
+    <p class="eyebrow">LIFE LATELY</p>
+    <h2>Making memories, one day at a time.</h2>
+    <p>Family adventures, little traditions, good food, and all the things that make this house a home.</p>
+  </div>
+  <div class="bottom-flower">❀</div>
+</section>
+
+<footer>Made with love, for our little family ♡</footer>
+</div>
+
+<script>
+const today = new Date();
+
+document.getElementById("today-date").textContent =
+  today.toLocaleDateString("en-US", {
+    weekday: "long",
+    month: "long",
+    day: "numeric"
+  });
+</script>
+
+:::
