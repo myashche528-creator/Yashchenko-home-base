@@ -55,7 +55,34 @@ ul.task-list li input[type="checkbox"] {
 
 
 
-<div class="dashboard">
+<div id="login-screen" class="login-screen" hidden="">
+  <div class="login-card">
+    <div class="login-flower">✿</div>
+    <p class="eyebrow">WELCOME HOME</p>
+    <h1>Our Little Home Base</h1>
+    <p class="login-subtitle">
+      A little more organized, a little less overwhelmed.
+    </p>
+
+    <form id="login-form">
+      <label for="login-email">Email address</label>
+      <input type="email" id="login-email" placeholder="Your email" required="">
+
+      <label for="login-password">Password</label>
+      <input type="password" id="login-password" placeholder="Your password" required="">
+
+      <button type="submit" class="login-button">
+        Sign in
+      </button>
+
+      <p id="login-message" role="alert"></p>
+    </form>
+
+    <p class="login-footer">Made with love, for our little family ♡</p>
+  </div>
+</div>
+
+<div class="dashboard" hidden="">
 
 <header class="welcome">
   <div>
@@ -138,6 +165,7 @@ document.getElementById("today-date").textContent =
     day: "numeric"
   });
 </script>
+<script type="module" src="js/app.js"></script>
 
 </main>
 <!-- /main column -->
